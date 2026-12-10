@@ -1,5 +1,6 @@
 :root{--ink:#073d49;--deep:#073b4b;--teal:#007f80;--mint:#bde8d7;--cream:#f9f6ec;--coral:#ff9b80;--yellow:#f9d66d;--line:#cbd9ce}
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
 button,a{font:inherit}
