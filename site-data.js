@@ -1,26 +1,26 @@
 // Replace these empty paths with files supplied by the maker.
 window.seaMonaData = {
-  logo: "./media/logo.png",
-  heroVideo: "./media/beach.mp4",
-  heroImage: "./media/coastal.jpg",
-  portrait: "./media/simona.jpg",
+  logo: "./assets/logo.png",
+  heroVideo: "./assets/beach-hero-10s.mp4",
+  heroImage: "./assets/coastal.jpg",
+  portrait: "./assets/simona.jpg",
   // Only add real, verified work. See README for the product fields.
   products: [
     {
       id: "woodland-sea-glass-necklace",
-      name: "Woodland sea-glass necklace",
+      name: "Sea-glass hoop earrings",
       category: "jewellery",
       status: "commission",
       image: "./media/products/20260408_103010.jpg",
-      imageAlt: "Sea-glass necklace resting on a piece of weathered wood"
+      imageAlt: "Pale sea-glass drops in silver-coloured hoop earrings on driftwood"
     },
     {
       id: "silver-hoop-sea-glass-earrings",
-      name: "Silver hoop sea-glass earrings",
+      name: "Brown sea-glass earrings",
       category: "jewellery",
       status: "commission",
       image: "./media/products/20260408_105611.jpg",
-      imageAlt: "Silver hoop earrings with pale sea-glass drops"
+      imageAlt: "Brown sea-glass earrings with gold-coloured leaf details"
     },
     {
       id: "sea-glass-dangle-earrings",
@@ -32,11 +32,11 @@ window.seaMonaData = {
     },
     {
       id: "blue-sea-glass-hoop-earrings",
-      name: "Blue sea-glass hoop earrings",
+      name: "Pale sea-glass hoop earrings",
       category: "jewellery",
       status: "commission",
       image: "./media/products/20260408_111235.jpg",
-      imageAlt: "Pair of metal hoop earrings with blue sea-glass details"
+      imageAlt: "Silver-coloured hoop earrings with pale sea-glass drops"
     },
     {
       id: "botanical-sea-glass-earrings",
